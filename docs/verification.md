@@ -2,6 +2,166 @@
 
 Each entry records the mathematical claim, its sources, the exact scope checked in Lean, and any additional computation. [Paired results table](../README.md#results)
 
+<a id="result-140"></a>
+
+### Jacobi–Stirling arbitrary weights: sharp cutoffs
+
+Lean proves non-splitting for the three explicit polynomials at orders 13, 28 and 31 using the insertion recurrence. Minimal orders use separate rational certificates and a written proof.
+
+[Proof](../proofs/local-round-27/weighted/Obstruction.md) · [Sources and verification](../proofs/local-round-27/README.md)
+
+<a id="result-141"></a>
+
+### Jacobi–Stirling simple roots near zero
+
+Uniform disk counts for every deletion count. Lean checks the sampling inequalities. The analytic zero count uses Rouché’s theorem in the manuscript. The full Gessel–Lin–Zeng conjecture remains open.
+
+[Proof](../proofs/local-round-27/EdgeRoots.md) · [Sources and verification](../proofs/local-round-27/README.md)
+
+<a id="result-142"></a>
+
+### Jacobi–Stirling adjacent interlacing near zero
+
+Written proof of interlacing for a growing prefix. Exact finite checks separately cover every adjacent pair through order 65.
+
+[Proof](../proofs/local-round-27/AdjacentEdgeRoots.md) · [Sources and verification](../proofs/local-round-27/README.md)
+
+<a id="result-143"></a>
+
+### Levit–Mandrescu Conjecture 6.2
+
+Lean constructs the graphs and proves the universal claim false. The minimality and census of 203 order-eight examples are checked separately.
+
+[Proof](../proofs/local-round-26/graph/MinimumAndFamilies.md) · [Sources and verification](../proofs/local-round-26/README.md)
+
+<a id="result-144"></a>
+
+### Unimodality for every graph corona base
+
+Written characterization of the attachments that guarantee unimodality for every base graph.
+
+[Proof](../proofs/local-round-26/graph/CoronaModes.md) · [Sources and verification](../proofs/local-round-26/README.md)
+
+<a id="result-145"></a>
+
+### Real zeros for the squared Delannoy triangle
+
+Lean verifies the algebraic and trigonometric identities, modulus comparison and conditional zero count. The manuscript supplies the sign points. Prior work is credited in the round overview.
+
+[Proof](../proofs/local-round-26/delannoy/DelannoySquare.md) · [Sources and verification](../proofs/local-round-26/README.md)
+
+<a id="result-146"></a>
+
+### Products of weighted Delannoy triangles
+
+Analytic proof for two diagonal-step weights, with component identities in Lean.
+
+[Proof](../proofs/local-round-26/delannoy/WeightedDelannoy.md) · [Sources and verification](../proofs/local-round-26/README.md)
+
+<a id="result-147"></a>
+
+### Real roots for the squared Eulerian triangle
+
+A growing lower bound and a finite exact check. Global real-rootedness remains open.
+
+[Proof](../proofs/local-round-26/delannoy/EulerianEdge.md) · [Sources and verification](../proofs/local-round-26/README.md)
+
+<a id="result-148"></a>
+
+### Ferroni’s independence-polytope conjecture
+
+Lean connects the explicit convex hull to its lattice counts and checks the nonreal-root certificate. The 1,165 dilation checks use native_decide. See the overview for the precise Ehrhart normalization and prior work.
+
+[Proof](../proofs/local-round-25/Counterexample.md) · [Sources and verification](../proofs/local-round-25/README.md)
+
+<a id="result-149"></a>
+
+### Infinite rank-two independence-polytope family
+
+Finite-moment argument with exact computations and a Lean sign certificate.
+
+[Proof](../proofs/local-round-25/EffectiveFamily.md) · [Sources and verification](../proofs/local-round-25/README.md)
+
+<a id="result-150"></a>
+
+### Sharp bound for three parallel classes
+
+The written proof uses Jacobi identities and a quadrature bound. Lean checks scalar inequalities.
+
+[Proof](../proofs/local-round-25/SmallClass.md) · [Sources and verification](../proofs/local-round-25/README.md)
+
+<a id="result-151"></a>
+
+### Nineteen interior counts for a nonreal-root certificate
+
+Lean verifies arithmetic bounds. The manuscript supplies the reciprocity argument.
+
+[Proof](../proofs/local-round-25/Interior.md) · [Sources and verification](../proofs/local-round-25/README.md)
+
+<a id="result-152"></a>
+
+### Stretching an edge in a branching tree
+
+Explicit negative elementary coefficients after sufficiently long subdivision. The overview describes the Lean identities and the combinatorial inputs.
+
+[Proof](../proofs/local-round-24/algebra/Subdivision.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
+<a id="result-153"></a>
+
+### Chromatic symmetric functions of separated forks
+
+Lean proves the result for the recursive tree representation from the explicit three-colouring sum. The manuscript explains the correspondence with ordinary trees.
+
+[Proof](../proofs/local-round-24/separated/Proof.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
+<a id="result-154"></a>
+
+### Connected partitions of every type at order 32
+
+Lean checks all 8,349 types for one explicit tree. The lower bound uses a separate computation.
+
+[Proof](../proofs/local-round-24/structural/EvenCounterexample.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
+<a id="result-155"></a>
+
+### Degree-four tree census through order 38
+
+Exact finite census and certificates. The Dahlberg–She–van Willigenburg conjecture remains open.
+
+[Proof](../proofs/local-round-24/search/Search.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
+<a id="result-156"></a>
+
+### Odd bridge subdivisions and elementary coefficients
+
+The manuscript and Bridge.lean give the combinatorial and algebraic parts.
+
+[Proof](../proofs/local-round-24/algebra/Odd-bridge.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
+<a id="result-157"></a>
+
+### Negative coefficient for two branching regions
+
+Includes the 141-vertex example and explicit integer coefficient. See the round overview and algebra sources.
+
+[Proof](../proofs/local-round-24/algebra/Two-hub-coefficient.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
+<a id="result-158"></a>
+
+### Projection onto divisible parts for trees
+
+Divisibility projection and its combinatorial proof.
+
+[Proof](../proofs/local-round-24/structural/DivisibleProjection.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
+<a id="result-159"></a>
+
+### Tree coefficients supported on two part sizes
+
+Computational certificates and verification code.
+
+[Proof](../proofs/local-round-24/search/TwoAlphabets.md) · [Sources and verification](../proofs/local-round-24/README.md)
+
 <a id="result-139"></a>
 
 ### Pastorek’s graph burning bound
